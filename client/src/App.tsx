@@ -25,7 +25,10 @@ function ProtectedRoute({ component: Component }: { component: React.ComponentTy
 
   useEffect(() => {
     if (!isLoading && !user) {
-      window.location.href = "/api/login";
+      // Avoid redirecting if we are already on the landing page
+      if (window.location.pathname !== "/") {
+        window.location.href = "/api/login";
+      }
     }
   }, [user, isLoading]);
 
