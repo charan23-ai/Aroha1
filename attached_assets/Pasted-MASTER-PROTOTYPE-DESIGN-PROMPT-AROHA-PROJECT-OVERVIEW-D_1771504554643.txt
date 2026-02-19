@@ -1,0 +1,371 @@
+MASTER PROTOTYPE DESIGN PROMPT — AROHA
+
+🧠 PROJECT OVERVIEW
+
+Design a mobile-first mental wellness platform called Aroha, built specifically for teenagers (13–19 years old).
+
+The platform must feel:
+	•	Safe
+	•	Non-judgmental
+	•	Emotionally calming
+	•	Modern & Gen-Z friendly
+	•	Gamified but not childish
+
+Aroha is NOT a clinical app.
+It is a daily mental wellness companion.
+
+⸻
+
+🎨 COLOR SYSTEM (VERY IMPORTANT)
+
+🌊 Primary Theme — “Calm Blue Ocean”
+	•	Primary: #3A86FF (Soft Blue)
+	•	Secondary: #A8DADC (Light Aqua)
+	•	Accent: #6C63FF (Calm Indigo)
+
+⸻
+
+💙 Emotional Colors
+	•	Calm / Safe: #E3F2FD (Light Blue Background)
+	•	Positive / Growth: #B7E4C7 (Soft Green)
+	•	Alert / Stress: #FFD6A5 (Soft Orange)
+	•	Critical / Warning: #FF6B6B (Muted Red)
+
+⸻
+
+⚫ Text Colors
+	•	Primary Text: #1A1A1A
+	•	Secondary Text: #6C757D
+	•	Disabled Text: #ADB5BD
+
+⸻
+
+🌫️ Background
+	•	Default: #F8F9FA (Light neutral)
+	•	Dark Mode: #0F172A (Deep navy)
+
+⸻
+
+🎯 DESIGN PRINCIPLES
+	•	Soft shadows
+	•	Rounded corners (16–24px radius)
+	•	Minimal text
+	•	Calm gradients
+	•	No harsh reds or blacks
+	•	Use breathing space
+
+⸻
+
+📱 CORE USER FLOW
+	1.	Onboarding
+	2.	Emotional check-in / diagnosis
+	3.	Personalized dashboard
+	4.	Feature exploration
+	5.	Therapist discovery
+	6.	Safe space usage
+	7.	Community interaction
+
+⸻
+
+🧩 FEATURES TO DESIGN (COMPLETE SYSTEM)
+
+⸻
+
+1️⃣ ONBOARDING EXPERIENCE
+
+🎯 Goal:
+
+Make users feel safe, understood, and welcomed
+
+⸻
+
+Screens:
+	•	Welcome screen
+	•	“How are you feeling today?” selection
+	•	Goal selection:
+	•	Reduce stress
+	•	Improve focus
+	•	Feel better
+	•	Just exploring
+
+⸻
+
+UI Elements:
+	•	Emoji sliders
+	•	Mood cards
+	•	Soft animations
+
+⸻
+
+👉 Tone:
+“Not a signup… but a conversation”
+
+⸻
+
+2️⃣ DIAGNOSTIC QUIZ (CORE FEATURE)
+
+🎯 Goal:
+
+Understand mental patterns (not label disorders)
+
+⸻
+
+Design:
+	•	10–15 question flow
+	•	Progress bar
+	•	One question per screen
+
+⸻
+
+Example:
+
+“How often do you feel overwhelmed?”
+
+Options:
+	•	Never
+	•	Sometimes
+	•	Often
+	•	Almost always
+
+⸻
+
+Output:
+	•	Emotional profile:
+	•	Stress Level
+	•	Anxiety Index
+	•	Mood Stability
+
+⸻
+
+👉 Avoid clinical language like “disorder”
+
+⸻
+
+3️⃣ INSIGHTS DASHBOARD
+
+🎯 Goal:
+
+Give users clarity about themselves
+
+⸻
+
+UI Elements:
+	•	Mood graph
+	•	Weekly trends
+	•	Emotional patterns
+
+⸻
+
+Cards:
+	•	“You felt stressed 3 times this week”
+	•	“Your mood improves after journaling”
+
+⸻
+
+👉 Make it feel like Spotify Wrapped for emotions
+
+⸻
+
+4️⃣ GAMIFIED CBT / DBT SYSTEM
+
+🎯 Goal:
+
+Turn therapy into action
+
+⸻
+
+Features:
+	•	Daily challenges
+	•	Skill-building tasks
+	•	Reward points
+
+⸻
+
+Examples:
+	•	“Write 3 things you’re grateful for”
+	•	“Take a 5-minute breathing break”
+
+⸻
+
+UI:
+	•	Progress bar
+	•	XP points
+	•	Streak system
+
+⸻
+
+👉 Must feel like a game, not homework
+
+⸻
+
+5️⃣ SAFE SPACE VAULT (CORE USP)
+
+🎯 Goal:
+
+Private emotional expression
+
+⸻
+
+Features:
+	•	Journaling
+	•	Poetry
+	•	Notes
+	•	Digital art
+
+⸻
+
+Security:
+	•	Passcode / biometric lock
+
+⸻
+
+UI:
+	•	Minimal
+	•	Dark calming background
+	•	No distractions
+
+⸻
+
+👉 Tagline idea:
+“Your space. Your rules.”
+
+⸻
+
+6️⃣ PEER COMMUNITY
+
+🎯 Goal:
+
+Reduce loneliness
+
+⸻
+
+Features:
+	•	Anonymous posts
+	•	Topic-based groups:
+	•	Exam stress
+	•	Anxiety
+	•	Relationships
+
+⸻
+
+UI:
+	•	Reddit-style threads
+	•	Reaction buttons
+	•	Moderation tools
+
+⸻
+
+👉 Must feel safe, not like toxic social media
+
+⸻
+
+7️⃣ THERAPIST DISCOVERY
+
+🎯 Goal:
+
+Bridge users to professionals
+
+⸻
+
+Features:
+	•	List of therapists
+	•	Filters:
+	•	Location
+	•	Price
+	•	Specialty
+
+⸻
+
+Cards show:
+	•	Name
+	•	Qualification
+	•	Price
+	•	Languages
+
+⸻
+
+👉 No booking system in MVP
+👉 Only contact info & awareness
+
+⸻
+
+8️⃣ PARENT–TEEN BRIDGE (UNIQUE FEATURE)
+
+🎯 Goal:
+
+Reduce communication gap
+
+⸻
+
+Features:
+	•	“Share insights” option
+	•	Educational modules for parents
+	•	Conversation guides
+
+⸻
+
+👉 Example:
+“How to talk to your child about stress”
+
+⸻
+
+9️⃣ NOTIFICATIONS SYSTEM
+
+🎯 Goal:
+
+Encourage engagement without pressure
+
+⸻
+
+Examples:
+	•	“How are you feeling today?”
+	•	“You’ve been consistent for 5 days!”
+
+⸻
+
+👉 No spam, only meaningful nudges
+
+⸻
+
+🔟 PROFILE & SETTINGS
+	•	Privacy controls
+	•	Data export
+	•	Dark mode
+	•	Passcode lock
+
+⸻
+
+🎨 VISUAL STYLE GUIDE
+
+🧩 UI Components:
+	•	Soft cards
+	•	Floating buttons
+	•	Rounded graphs
+	•	Minimal icons
+
+⸻
+
+🌀 Animations:
+	•	Slow transitions
+	•	Breathing effects
+	•	Calm loading screens
+
+⸻
+
+✨ Typography:
+	•	Headings: Poppins / Inter
+	•	Body: Inter / Roboto
+
+⸻
+
+🧠 EMOTIONAL UX RULES
+	•	Never use fear-based messaging
+	•	Never label users
+	•	Always be supportive
+	•	Always give control to user
+
+⸻
+
+👉 Replace:
+❌ “You are depressed”
+✔ “You may be feeling low recently”
