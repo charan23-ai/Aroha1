@@ -21,16 +21,16 @@ import NotFound from "@/pages/not-found";
 
 function ProtectedRoute({ component: Component }: { component: React.ComponentType }) {
   const { user, isLoading } = useAuth();
-  const [, setLocation] = useLocation();
+  const [location, setLocation] = useLocation();
 
   useEffect(() => {
     if (!isLoading && !user) {
-      // Avoid redirecting if we are already on the landing page
-      if (window.location.pathname !== "/") {
+      // Only redirect if we're not already on the landing page
+      if (location !== "/") {
         window.location.href = "/api/login";
       }
     }
-  }, [user, isLoading]);
+  }, [user, isLoading, location]);
 
   if (isLoading) {
     return (
@@ -40,7 +40,10 @@ function ProtectedRoute({ component: Component }: { component: React.ComponentTy
     );
   }
 
-  if (!user) return null;
+  if (!user) {
+    // If not authenticated, we should probably just show the Landing page or stay null while redirecting
+    return null;
+  }
 
   return <Component />;
 }

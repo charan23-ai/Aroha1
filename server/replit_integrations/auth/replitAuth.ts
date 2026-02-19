@@ -114,7 +114,7 @@ export async function setupAuth(app: Express) {
     ensureStrategy(req.hostname);
     passport.authenticate(`replitauth:${req.hostname}`, {
       successRedirect: "/dashboard",
-      failureRedirect: "/",
+      failureRedirect: "/api/login",
     })(req, res, next);
   });
 
