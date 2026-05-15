@@ -1,0 +1,31 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0K12:55:57 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+12:56:23 PM [express] GET /api/login 302 in 20ms
+12:56:50 PM [express] GET /api/auth/user 200 in 6ms
+12:56:51 PM [express] GET /api/login 302 in 13ms
+12:57:00 PM [express] GET /api/callback 302 in 264ms
+12:57:03 PM [express] GET /api/auth/user 200 in 9ms
+12:57:05 PM [express] GET /api/login 302 in 5ms
+12:57:11 PM [express] GET /api/callback 302 in 187ms
+12:57:14 PM [express] GET /api/auth/user 200 in 10ms
+12:57:14 PM [express] GET /api/login 302 in 6ms
+12:57:20 PM [express] GET /api/callback 302 in 204ms
+12:57:23 PM [express] GET /api/auth/user 200 in 10ms
+12:57:23 PM [express] GET /api/login 302 in 6ms
+12:57:29 PM [express] GET /api/callback 302 in 180ms
+12:57:33 PM [express] GET /api/auth/user 200 in 9ms
+12:57:33 PM [express] GET /api/login 302 in 5ms
+12:57:51 PM [express] GET /api/callback 302 in 207ms
+12:57:54 PM [express] GET /api/auth/user 200 in 8ms
+12:57:55 PM [express] GET /api/login 302 in 6ms
+12:58:01 PM [express] GET /api/callback 302 in 64ms
+12:58:01 PM [express] GET /api/login 302 in 5ms
+12:58:46 PM [express] GET /api/callback 302 in 221ms
+12:58:49 PM [express] GET /api/auth/user 200 in 9ms
+12:58:50 PM [express] GET /api/login 302 in 6ms
